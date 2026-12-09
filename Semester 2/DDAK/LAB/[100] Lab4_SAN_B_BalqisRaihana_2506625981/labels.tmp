@@ -1,0 +1,33 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.1.42</VERSION>
+ <DEVICE>ATmega8515</DEVICE>
+ <WORKING_DIR>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes</DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes\m8515def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.map</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <START><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>10</LINE></START>
+  <INIT_BLOCK1><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>16</LINE></INIT_BLOCK1>
+  <TABLE1><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>39</LINE></TABLE1>
+  <FUNGSI_A><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>47</LINE></FUNGSI_A>
+  <INIT_BLOCK2><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>24</LINE></INIT_BLOCK2>
+  <TABLE2><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>43</LINE></TABLE2>
+  <FUNGSI_B><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>60</LINE></FUNGSI_B>
+  <FOREVER><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>35</LINE></FOREVER>
+  <LOOP_A><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>49</LINE></LOOP_A>
+  <LOOP_B><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-3_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>61</LINE></LOOP_B>
+ </LABELS>
+</ASSEMBLER_INFO>

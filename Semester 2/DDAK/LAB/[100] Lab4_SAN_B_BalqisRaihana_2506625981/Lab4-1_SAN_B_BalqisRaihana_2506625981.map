@@ -1,0 +1,10 @@
+
+AVRASM ver. 2.1.42  C:\Users\Balqis\OneDrive\DDAK\Lab4_SAN_B_BalqisRaihana_2506625981\Lab4-1_SAN_B_BalqisRaihana_2506625981.asm Tue Apr 21 19:16:09 2026
+
+
+CSEG start        00000000
+CSEG cek_keuntungan_besar 00000004
+CSEG keuntungan_kecil 00000008
+CSEG cek_skor     00000009
+CSEG bukti_lemah  0000000d
+CSEG selesai      0000000e

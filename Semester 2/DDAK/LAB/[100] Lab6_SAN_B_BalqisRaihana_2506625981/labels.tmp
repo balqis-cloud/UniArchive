@@ -1,0 +1,43 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.1.42</VERSION>
+ <DEVICE>ATmega8515</DEVICE>
+ <WORKING_DIR>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes</DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes\m8515def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.map</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <MAIN><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>42</LINE></MAIN>
+  <INTERRUPT_HIGH_ALERT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>226</LINE></INTERRUPT_HIGH_ALERT>
+  <INTERRUPT_SWITCH_SHIFT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>218</LINE></INTERRUPT_SWITCH_SHIFT>
+  <INIT_STACK_POINTER><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>49</LINE></INIT_STACK_POINTER>
+  <INIT_PORTS><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>56</LINE></INIT_PORTS>
+  <INIT_INT_INTERRUPT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>70</LINE></INIT_INT_INTERRUPT>
+  <INIT_EXT_INTERRUPT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>78</LINE></INIT_EXT_INTERRUPT>
+  <CHECK_STATUS><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>90</LINE></CHECK_STATUS>
+  <CHECK_SHIFT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>104</LINE></CHECK_SHIFT>
+  <NORMAL><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>97</LINE></NORMAL>
+  <SET_ALL_ALERT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>206</LINE></SET_ALL_ALERT>
+  <SHIFT_2><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>142</LINE></SHIFT_2>
+  <SHIFT_1><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>111</LINE></SHIFT_1>
+  <SHIFT_3><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>173</LINE></SHIFT_3>
+  <SHIFT_1_NORMAL><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>135</LINE></SHIFT_1_NORMAL>
+  <DELAY><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>241</LINE></DELAY>
+  <SHIFT_2_NORMAL><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>166</LINE></SHIFT_2_NORMAL>
+  <SHIFT_3_NORMAL><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>197</LINE></SHIFT_3_NORMAL>
+  <EXIT_INTERRUPT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>235</LINE></EXIT_INTERRUPT>
+  <L2><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab6_SAN_B_BalqisRaihana_2506625981\Lab6_SAN_B_BalqisRaihana_2506625981_Ganjil.asm</FILE><LINE>244</LINE></L2>
+ </LABELS>
+</ASSEMBLER_INFO>

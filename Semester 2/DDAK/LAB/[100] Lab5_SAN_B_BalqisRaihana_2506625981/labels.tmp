@@ -1,0 +1,42 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.1.42</VERSION>
+ <DEVICE>ATmega8515</DEVICE>
+ <WORKING_DIR>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes</DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes\m8515def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.map</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <MAIN><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>17</LINE></MAIN>
+  <GANTI_GROUP><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>115</LINE></GANTI_GROUP>
+  <GANTI_SPEED><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>121</LINE></GANTI_SPEED>
+  <LED_RED><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>49</LINE></LED_RED>
+  <LED_GREEN><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>76</LINE></LED_GREEN>
+  <DELAY_ON><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>132</LINE></DELAY_ON>
+  <DELAY_SWITCH><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>185</LINE></DELAY_SWITCH>
+  <DELAY_OFF><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>141</LINE></DELAY_OFF>
+  <DO_DELAY_ON_CEPAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>137</LINE></DO_DELAY_ON_CEPAT>
+  <DELAY_ON_LAMBAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>167</LINE></DELAY_ON_LAMBAT>
+  <DELAY_ON_CEPAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>155</LINE></DELAY_ON_CEPAT>
+  <DO_DELAY_OFF_CEPAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>146</LINE></DO_DELAY_OFF_CEPAT>
+  <DELAY_OFF_LAMBAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>182</LINE></DELAY_OFF_LAMBAT>
+  <DELAY_OFF_CEPAT><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>179</LINE></DELAY_OFF_CEPAT>
+  <L2><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>157</LINE></L2>
+  <L1><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>159</LINE></L1>
+  <L4><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>169</LINE></L4>
+  <L3><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>171</LINE></L3>
+  <L_BM><FILE>C:\Users\Balqis\OneDrive\DDAK\Lab5_SAN_B_BalqisRaihana_2506625981\Lab5_SAN_B_BalqisRaihana_2506625981.asm</FILE><LINE>188</LINE></L_BM>
+ </LABELS>
+</ASSEMBLER_INFO>
