@@ -1,0 +1,2 @@
+@ECHO OFF
+"C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\avrasm2.exe" -S "C:\Users\Balqis\OneDrive\DDAK\labels.tmp" -fI -W+ie -C V2E -o "C:\Users\Balqis\OneDrive\DDAK\InterruptTest.hex" -d "C:\Users\Balqis\OneDrive\DDAK\InterruptTest.obj" -e "C:\Users\Balqis\OneDrive\DDAK\InterruptTest.eep" -m "C:\Users\Balqis\OneDrive\DDAK\InterruptTest.map" "C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm"

@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "JUnit 5 Starter Pack\\src",
+        "LAB01",
+        "LAB02"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Balqis\\OneDrive\\Codes for VSCode\\DDP2 (G)\\lib\\hamcrest-core-1.3.jar",
+        "c:\\Users\\Balqis\\OneDrive\\Codes for VSCode\\DDP2 (G)\\lib\\junit-4.13.2.jar"
+    ]
+}
