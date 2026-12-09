@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "g:\\My Drive\\Teaching\\DDP2-JavaBasicOO\\code-examples\\junit-platform-console-standalone-1.9.1.jar"
+        ],
+        "exclude": [
+            "lib/junit-platform-console-standalone-1.13.0-M3.jar"
+        ]
+    }
+}

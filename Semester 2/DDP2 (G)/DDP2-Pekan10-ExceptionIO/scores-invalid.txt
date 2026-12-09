@@ -1,0 +1,3 @@
+amir a aa 10
+budi b bb duabelas
+cecep c cc 15

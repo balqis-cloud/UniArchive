@@ -1,0 +1,29 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.1.42</VERSION>
+ <DEVICE>ATmega8515</DEVICE>
+ <WORKING_DIR>C:\Users\Balqis\OneDrive\DDAK</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes</DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes\m8515def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.map</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <main><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>12</LINE></main>
+  <ext_int0><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>39</LINE></ext_int0>
+  <ext_int1><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>65</LINE></ext_int1>
+  <ext_int2><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>90</LINE></ext_int2>
+  <enableinterrupt><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>28</LINE></enableinterrupt>
+  <loop><FILE>C:\Users\Balqis\OneDrive\DDAK\InterruptTest.asm</FILE><LINE>33</LINE></loop>
+ </LABELS>
+</ASSEMBLER_INFO>

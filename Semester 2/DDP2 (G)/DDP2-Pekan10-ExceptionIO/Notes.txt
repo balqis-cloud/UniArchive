@@ -1,0 +1,4 @@
+Pelajari berkas-berkas berikut:
+Ubah static method menjadi method milik object!
+Pada semua berkas yang ada static nya (kecuali main).
+Buat custom exception berbahasa indonesia.
