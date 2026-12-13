@@ -70,7 +70,7 @@ print(lizt)
 # Essay 4
 name_of_file = input("input file name = ")
 opened_file = open(name_of_file, "r")
-conctents = opened_file.read().split()
+contents = opened_file.read().split()
 count = 0
 for word in contents:
     if len(word)%2 == 1:
